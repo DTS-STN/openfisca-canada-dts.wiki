@@ -9,7 +9,7 @@ Welcome to the openfisca-canada-dts Coding Guidelines wiki!
 
 example:
 `class IncomeStatus(Enum):
-    ALL_INCOME = "lost all income"
-    SOME_INCOME = "lost some income"
-    UNCHANGED_INCOME = "lost no income"
-    UNKNOWN = "unknown"`
+ALL_INCOME = "lost all income"
+SOME_INCOME = "lost some income"
+UNCHANGED_INCOME = "lost no income"
+UNKNOWN = "unknown"`
