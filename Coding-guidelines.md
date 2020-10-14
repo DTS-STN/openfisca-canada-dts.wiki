@@ -24,5 +24,5 @@ class IncomeStatus(Enum):
 #### example
 ```
 class benefit_name__is_eligible(Variable):
-class this_is_a_clear_variable_to_demonstrate_snake_case
+class this_is_a_clear_variable_to_demonstrate_snake_case(Variable)
 ```
