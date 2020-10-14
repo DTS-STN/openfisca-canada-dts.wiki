@@ -15,3 +15,14 @@ class IncomeStatus(Enum):
    UNCHANGED_INCOME = "lost no income"
    UNKNOWN = "unknown"
 ```
+
+### Variable name standards
+* Variables are named using snake case
+* Top level eligibility variables are named is_eligible prefixed with benefit named followed by two underscores
+* Regular variables should have specific and clear names for their purpose
+
+#### example
+```
+class benefit_name__is_eligible(Variable):
+class this_is_a_clear_variable_to_demonstrate_snake_case
+```
