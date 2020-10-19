@@ -27,6 +27,9 @@ class benefit_name__is_eligible(Variable):
 class this_is_a_clear_variable_to_demonstrate_snake_case(Variable)
 ```
 #### Variable example
+Optional fields
+* end
+* default_value
 ```
 class benefit_name__is_eligible(Variable):
     value_type = bool
