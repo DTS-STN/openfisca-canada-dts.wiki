@@ -41,11 +41,24 @@ class benefit_name__is_eligible(Variable):
 ### Folder structure standard
 * Folders are named using snake case
 * Folders are to follow an intuitive pattern to allow variables to be easily reused
-##### Folder name examples
+##### Folder naming example
 ```
-country
--> country_population
--> provinces
----> province_population
+->country
+---> country_population
+---> provinces
+-----> province_population
 ```
 ### Unit test standard
+* Tests folder structure should mirror variables
+* Unit tests are written in a specific way to utilise the OpenFisca framework using yaml
+##### yaml unit test example
+https://openfisca.org/doc/openfisca-python-api/openfisca_test.html
+```
+    - name: "Example test"
+      period: 2020-09
+      absolute_error_margin: 0
+      input:
+        example_input: true
+      output:
+        example_output_is_eligible: true
+```
