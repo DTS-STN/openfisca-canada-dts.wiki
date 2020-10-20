@@ -6,6 +6,7 @@ Welcome to the openfisca-canada-dts Coding Guidelines wiki!
 * Enum in all caps
 * Value human readable
 * Enums used for the OF enum approach all include unknown as an option
+* Enum is the standard approach for benefit finder over booleans and strings
 
 Clarification: The IncomeStatus enum can live with the income_status variable in the same .py file because they are a 1 to 1 relationship. However, BooleanEnum should not live with cerb_is_eligible because many places will use the BooleanEnum
 #### example
@@ -75,3 +76,5 @@ https://openfisca.org/doc/openfisca-python-api/openfisca_test.html
       output:
         example_output_is_eligible: true
 ```
+### Reform
+To be defined...
