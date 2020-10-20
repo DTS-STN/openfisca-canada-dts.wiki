@@ -51,6 +51,7 @@ class benefit_name__is_eligible(Variable):
 ### Unit test standard
 * Tests folder structure should mirror variables
 * Unit tests are written in a specific way to utilise the OpenFisca framework using yaml
+* Minimum 80% coverage
 ##### yaml unit test example
 https://openfisca.org/doc/openfisca-python-api/openfisca_test.html
 ```
