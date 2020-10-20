@@ -39,4 +39,13 @@ class benefit_name__is_eligible(Variable):
             return persons('this_is_a_clear_variable_to_demonstrate_snake_case', period)
 ```
 ### Folder structure standard
+* Folders are named using snake case
+* Folders are to follow an intuitive pattern to allow variables to be easily reused
+##### Folder name examples
+```
+country
+-> country_population
+-> provinces
+---> province_population
+```
 ### Unit test standard
