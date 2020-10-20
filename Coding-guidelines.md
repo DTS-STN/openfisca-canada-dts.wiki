@@ -1,7 +1,7 @@
 Welcome to the openfisca-canada-dts Coding Guidelines wiki!
 
 ### Enum standards
-* Enums live with variable using them with unless common throughout the project
+* Enums live with their variables unless they are common throughout the project
 * Class names camel case
 * Enum in all caps
 * Value human readable
