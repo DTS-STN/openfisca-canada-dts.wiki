@@ -1,12 +1,13 @@
 Welcome to the openfisca-canada-dts Coding Guidelines wiki!
 
 ### Enum standards
-* Enums live with variable using them with unless common throughout the project (eg. boolean)
+* Enums live with variable using them with unless common throughout the project
 * Class names camel case
 * Enum in all caps
 * Value human readable
 * Enums used for the OF enum approach all include unknown as an option
 
+Clarification: The IncomeStatus enum can live with the income_status variable in the same .py file because they are a 1 to 1 relationship. However, BooleanEnum should not live with cerb_is_eligible because many places will use the BooleanEnum
 #### example
 ```
 class IncomeStatus(Enum):
