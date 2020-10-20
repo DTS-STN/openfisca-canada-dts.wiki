@@ -27,9 +27,7 @@ class benefit_name__is_eligible(Variable):
 class this_is_a_clear_variable_to_demonstrate_snake_case(Variable)
 ```
 #### Variable example
-Optional fields
-* end
-* default_value
+https://openfisca.org/doc/openfisca-python-api/variables.html
 ```
 class benefit_name__is_eligible(Variable):
     value_type = bool
@@ -40,3 +38,5 @@ class benefit_name__is_eligible(Variable):
         def formula(persons, period, parameters):
             return persons('this_is_a_clear_variable_to_demonstrate_snake_case', period)
 ```
+### Folder structure standard
+### Unit test standard
