@@ -31,7 +31,7 @@ class this_is_a_clear_variable_to_demonstrate_snake_case(Variable)
 https://openfisca.org/doc/openfisca-python-api/variables.html
 ```
 class benefit_name__is_eligible(Variable):
-    value_type = bool
+    value_type = Enum
     entity = Person
     definition_period = MONTH
     label = u"is person eligible for benefit"
