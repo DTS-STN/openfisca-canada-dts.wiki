@@ -44,10 +44,21 @@ class benefit_name__is_eligible(Variable):
 * Folders are to follow an intuitive pattern to allow variables to be easily reused
 ##### Folder naming example
 ```
-->country
+-> benefit_eligiblity
+---> emergency_relief
+-----> cerb__is_eligible.py
+-----> crb__is_eligibility.py
+---> emplyoment
+---> student
+-> country
+---> age
+----->country_age.py
 ---> country_population
 ---> provinces
 -----> province_population
+-> person
+---> age
+-----> person_age.py
 ```
 ### Unit test standard
 * Tests folder structure should mirror variables
